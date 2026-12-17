@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100e1e">
+  <title>illustro_ — Minecraft Developer</title>
+  <meta name="description" content="Minecraft builds and projects by illustro_. Explore the PiCore plugin suite and get in touch on Discord.">
+  <link rel="icon" href="brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <link rel="stylesheet" href="controls.css">
+  <script src="media-menu.js" defer></script>
+  <script src="player.js" defer></script>
+  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="airships.css">
+  <script src="airships.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+  <main>
+    <section id="home" aria-labelledby="name">
+      <div class="scene" aria-hidden="true">
+        <div class="sky"></div><div class="stars"></div><div class="far"></div>
+        <div class="peaks"></div><div class="woods"></div><div class="pines"></div><div class="shade"></div>
+      </div>
+
+      <header class="wrap">
+        <a class="brand" href="#home"><img src="brand.svg" width="36" height="36" alt="">illustro<span>_</span></a>
+        <nav id="navigation" aria-label="Main">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#work">Work</a>
+          <a href="#collaborators">Collaborators</a>
+        </nav>
+        <button class="discord" data-contact><img src="icons/discord.svg" alt="">Discord</button>
+        <button class="icon-button menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu">
+          <img src="icons/menu.svg" alt="">
+        </button>
+      </header>
+
+      <div class="intro wrap">
+        <p class="eyebrow"><span class="twinkle"></span>Minecraft Developer</p>
+        <h1 id="name">illustro<span>_</span></h1>
+        <p class="summary">I build custom plugins, game modes, and worlds for Minecraft servers.</p>
+        <div class="hero-actions">
+          <a href="#work" class="primary">View my work <img src="icons/arrow-down.svg" alt=""></a>
+          <a href="#builds" class="browse-builds"><img src="icons/image.svg" alt=""> My builds</a>
+        </div>
+      </div>
+
+      <div class="fleet"></div>
+      <div class="wrap scene-controls">
+        <button class="flight-toggle" hidden></button>
+        <div class="switch" role="group" aria-label="Landscape lighting">
+          <button data-light="dusk" aria-pressed="true" aria-label="Dusk" title="Dusk"><img src="icons/sun.svg" alt=""></button>
+          <button data-light="night" aria-pressed="false" aria-label="Night" title="Night"><img src="icons/moon.svg" alt=""></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title"><span class="twinkle"></span>My work</h2>
+        <div class="filters" role="group" aria-label="Filter work">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="builds" aria-pressed="false">Builds</button>
+          <button data-filter="projects" aria-pressed="false">Projects</button>
+        </div>
+      </div>
+      <div class="gallery"></div>
+      <p class="sr" id="results" role="status"></p>
+      <noscript>Enable JavaScript to browse projects and get in touch.</noscript>
+    </section>
+
+    <section class="wrap section" id="collaborators" aria-labelledby="collab-title">
+      <h2 id="collab-title"><span class="twinkle"></span>Servers &amp; collaborators</h2>
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-labelledby="collab-title">
+        <div class="partners"></div>
+        <div class="rotation" hidden>
+          <button aria-label="Previous card"><img src="icons/arrow-left.svg" alt=""></button>
+          <div class="positions"></div>
+          <button aria-label="Next card"><img src="icons/arrow-right.svg" alt=""></button>
+          <button class="rotate"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <a class="brand" href="https://github.com/scrunc" aria-label="illustro_ on GitHub"><img class="portrait" width="40" height="40" alt="">illustro<span>_</span></a>
+    <a class="invite"><img src="icons/discord.svg" alt=""> Discord</a>
+    <a href="#home">Back to top <img src="icons/arrow-up.svg" alt=""></a>
+  </footer>
+
+  <dialog id="contact" aria-labelledby="contact-title">
+    <button class="icon-button close" aria-label="Close"><img src="icons/close.svg" alt=""></button>
+    <img class="portrait" width="84" height="84" alt="">
+    <h2 id="contact-title">Get in touch</h2>
+    <p>Find me on Discord</p>
+    <button class="copy" aria-label="Copy Discord username"><strong></strong><img src="icons/copy.svg" alt=""></button>
+    <p class="feedback" role="status"></p>
+    <a class="primary" hidden target="_blank" rel="noopener noreferrer">Join Discord <img src="icons/external-link.svg" alt=""></a>
+  </dialog>
+
+  <dialog id="project" aria-labelledby="project-title">
+    <div class="project-controls">
+      <button class="back" hidden><img src="icons/arrow-left.svg" alt=""><span></span></button>
+      <button class="icon-button close" aria-label="Close"><img src="icons/close.svg" alt=""></button>
+    </div>
+    <img class="banner" alt="" hidden>
+    <div class="details">
+      <p class="eyebrow"></p>
+      <h2 id="project-title"></h2>
+      <p class="description"></p>
+      <a hidden target="_blank" rel="noopener noreferrer">Visit project <img src="icons/external-link.svg" alt=""></a>
+      <a class="release" hidden target="_blank" rel="noopener noreferrer">Latest release <img src="icons/external-link.svg" alt=""></a>
+    </div>
+    <div class="project-sections" role="group" aria-label="Project sections" hidden></div>
+    <ul class="entry-list" hidden></ul>
+    <div class="thumbnails" role="group" aria-label="Choose a screenshot" hidden></div>
+    <div class="viewer"></div>
+    <div class="media-footer" hidden>
+      <p class="media-name" aria-live="polite"></p>
+      <div class="pager" hidden>
+        <button class="icon-button" aria-label="Previous media"><img src="icons/arrow-left.svg" alt=""></button>
+        <span role="status"></span>
+        <button class="icon-button" aria-label="Next media"><img src="icons/arrow-right.svg" alt=""></button>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="empty-work">
+    <div class="placeholder">
+      <img alt="">
+      <h3></h3>
+      <p></p>
+    </div>
+  </template>
+  <template id="card">
+    <button class="card">
+      <span class="cover"></span>
+      <span class="caption">
+        <span class="eyebrow"></span>
+        <strong></strong>
+        <span class="teaser"></span>
+        <span class="explore"><span>View project</span><img src="icons/arrow-right.svg" alt=""></span>
+      </span>
+    </button>
+  </template>
+</body>
+</html>

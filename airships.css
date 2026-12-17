@@ -1,0 +1,91 @@
+.fleet {
+  position: absolute;
+  left: 49%;
+  right: 3%;
+  top: 19%;
+  height: 64%;
+  max-width: 750px;
+  pointer-events: none;
+}
+.ship {
+  --high: #eed6ff;
+  --mid: #b080ed;
+  --low: #674386;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 49%;
+  max-width: 332px;
+  aspect-ratio: 120/102;
+  display: block;
+  pointer-events: auto;
+  animation: float 8s ease-in-out infinite paused;
+  filter: drop-shadow(0 6px 0 #160e2c38);
+}
+.ship.clips {
+  --high: #aeffe6;
+  --mid: #4bc5bc;
+  --low: #2f657a;
+  inset: auto 0 0 auto;
+  animation-duration: 10s;
+  animation-delay: -4s;
+}
+.moving .ship { animation-play-state: running }
+.ship svg { width: 100%; position: absolute; inset: 0 0 auto }
+.billboard {
+  display: block;
+  position: absolute;
+  inset: 43% 13% auto;
+  background: #19142d;
+  padding: 1.5% 1.5% 0;
+  border: 2px solid #ac7357;
+  box-shadow: 0 -2px #ffe29c, 0 0 0 3px #21162f;
+  border-radius: 3px;
+}
+.ship:is(:hover,:focus-visible) .billboard { border-color: var(--high); box-shadow: 0 0 0 3px #21162f, 0 0 20px var(--mid) }
+.footage { display: block; aspect-ratio: 16/9; overflow: hidden }
+.footage :is(img,video) { width: 100%; height: 100%; object-fit: cover; animation: reveal .45s ease-out }
+.ship-label { display: block; font-size: clamp(10px,1.04vw,14px); font-weight: 700; line-height: 1.65; color: var(--high) }
+.flight-toggle {
+  pointer-events: auto;
+  width: 48px;
+  background: #100d20cc;
+  border: 1px solid #ffffff38;
+  border-radius: 10px;
+  margin-right: 8px;
+  font-weight: bold;
+}
+.flight-toggle:hover { background: #45355f }
+@keyframes float {
+  0%,100% { transform: translate(-2%, 2%) }
+  50% { transform: translate(2%, -3%) }
+}
+@keyframes reveal { from { opacity: .35 } }
+@media (min-width:761px) and (max-width:980px) {
+  .fleet { left: 54%; height: 60% }
+}
+@media (max-width:760px) {
+  /* Make room for the active ship's controls without moving its screen. */
+  .fleet:has([aria-expanded=true]) .ship[aria-expanded=false] {
+    scale: .52;
+    transform-origin: left top;
+    opacity: .72;
+  }
+  .fleet:has([aria-expanded=true]) .clips[aria-expanded=false] {
+    transform-origin: right top;
+    top: 0;
+    bottom: auto;
+  }
+  .intro { margin-block: 0; padding: 44px 0 0 }
+  .fleet:not(:empty) {
+    position: relative;
+    inset: auto;
+    width: min(98%,560px);
+    height: clamp(196px,54vw,305px);
+    margin: 26px auto 94px;
+  }
+  .ship-label { font-size: clamp(10px,2.6vw,13px) }
+}
+@media (prefers-reduced-motion:reduce) {
+  .ship, .footage :is(img,video) { animation: none }
+}

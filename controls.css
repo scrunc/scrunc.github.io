@@ -1,0 +1,129 @@
+/* Keep native scrolling, including keyboard and touch gestures. */
+@media (forced-colors: none) {
+  :root, * { scrollbar-color: #aa87ed #19152b }
+  @supports selector(::-webkit-scrollbar) {
+    :root, :root * { scrollbar-color: auto; scrollbar-width: auto }
+    ::-webkit-scrollbar { width: 14px; height: 14px }
+    ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: #120f21 }
+    ::-webkit-scrollbar-thumb {
+      background: #a685e4;
+      border: 3px solid #120f21;
+      border-radius: 6px;
+      box-shadow: inset 0 2px #d8c3ff, inset 0 -2px #644596;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: #c9adff }
+    ::-webkit-scrollbar-thumb:active { background: #85e4d4; box-shadow: inset 0 -2px #418276 }
+    ::-webkit-scrollbar-button { display: none }
+    .thumbnails::-webkit-scrollbar, nav::-webkit-scrollbar { width: 11px; height: 11px }
+  }
+}
+
+pixel-player {
+  --mint: #84e5d4;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+  background: #070610;
+  color: #fffaff;
+  overflow: hidden;
+}
+.asset pixel-player { border-radius: 8px }
+pixel-player .screen { position: relative; display: grid; place-items: center; min-height: 0; cursor: pointer }
+pixel-player .screen video { display: block; width: 100%; object-fit: contain; border-radius: 0 }
+pixel-player .deck {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 15px;
+  background: linear-gradient(#262038,#191628);
+  border-block: 1px solid #46395f;
+}
+pixel-player button {
+  flex: none; border: 0; border-radius: 6px; width: 38px; min-height: 0; height: 38px;
+  background: transparent; padding: 0; color: #e4dcfa; font: 650 13px/1 sans-serif;
+}
+pixel-player button svg { width: 20px; height: 20px; fill: currentColor }
+pixel-player button:enabled:hover, pixel-player button[aria-pressed=true] { color: var(--mint); background: #44355c }
+pixel-player .play, pixel-player .start {
+  background: var(--accent); color: #211437; box-shadow: inset 0 2px #dfcaff, 0 3px #7050a7;
+}
+pixel-player .play:enabled:hover, pixel-player .start:enabled:hover { background: #decaff; color: #211437 }
+pixel-player .start {
+  position: absolute; width: clamp(36px,10cqw,62px); aspect-ratio: 1; height: auto;
+  box-shadow: inset 0 3px #e4d3ff, 0 4px #7050a7, 0 0 0 4px #190f30cc;
+}
+pixel-player .start svg { width: 52%; height: 52% }
+pixel-player button:active { transform: translateY(2px) }
+pixel-player .time { white-space: nowrap; font: 500 13px/1.2 "DM Sans", DM, sans-serif; font-variant-numeric: tabular-nums; color: #d7cce9 }
+pixel-player input[type=range] {
+  appearance: none; padding: 0; margin: 0; border: 0; min-width: 0; height: 32px;
+  cursor: pointer; background: transparent; accent-color: var(--mint); border-radius: 0;
+  --rail: linear-gradient(to right, var(--fill) var(--at,0%), #54496e var(--at,0%));
+}
+pixel-player input.seek { flex: 1; --fill: var(--mint); margin-inline: 8px }
+pixel-player .volume { width: 72px; --fill: var(--accent) }
+pixel-player input::-webkit-slider-runnable-track { height: 6px; background: var(--rail) }
+pixel-player input::-moz-range-track { height: 6px; background: var(--rail) }
+pixel-player input::-webkit-slider-thumb {
+  appearance: none; width: 12px; height: 14px; margin-top: -4px;
+  background: #fff7eb; border: 2px solid var(--fill); box-shadow: 0 2px #17112c;
+}
+pixel-player input::-moz-range-thumb {
+  width: 8px; height: 10px; border-radius: 0; background: #fff7eb; border: 2px solid var(--fill);
+}
+pixel-player:fullscreen .screen { flex: 1 }
+pixel-player:fullscreen .screen video { position: absolute; inset: 0; height: 100%; max-height: none; aspect-ratio: auto }
+@container (max-width: 570px) {
+  pixel-player .deck { flex-wrap: wrap; gap: 2px; padding: 0 8px 7px }
+  pixel-player input.seek { order: -1; flex: 1 0 95%; margin-inline: 0 }
+  pixel-player .volume { display: none }
+  pixel-player .time { margin: 0 auto 0 7px; font-size: 12px }
+  pixel-player button { width: 34px; height: 34px }
+}
+@container (max-width: 280px) {
+  pixel-player .speed { display: none }
+  pixel-player .deck { justify-content: space-between; padding: 0 4px 5px }
+  pixel-player input.seek { height: 24px }
+}
+@container (max-width: 204px) {
+  pixel-player .time { display: none }
+  pixel-player button { width: 30px; height: 30px }
+  pixel-player .start { display: none }
+}
+@media (forced-colors: active) {
+  pixel-player input[type=range] { appearance: auto }
+  pixel-player button { border: 1px solid ButtonText }
+}
+
+.media-menu {
+  position: fixed; inset: 0; margin: 0; width: 100%; height: 100%;
+  background: transparent; border: none; padding: 0; pointer-events: none;
+  overflow: visible; z-index: 100; color: #fffaff;
+}
+.media-menu button {
+  position: absolute; pointer-events: auto; display: flex; align-items: center;
+  justify-content: flex-start; gap: 8px; width: 104px; height: 42px; min-height: 0;
+  background: #201930; color: #fffaff; padding: 0 10px; border: 2px solid #ab89e9;
+  border-radius: 5px; font: 700 13px/1 "DM Sans",DM,sans-serif;
+  box-shadow: inset 0 2px #493766, 0 3px #674599, 0 0 0 3px #130e24, 0 6px 12px #0b071e66;
+}
+.media-menu button:first-child { border-color: #86ead9; box-shadow: inset 0 2px #355257, 0 3px #377970, 0 0 0 3px #130e24 }
+.media-menu button svg { width: 18px; height: 18px; fill: #d4baff; flex: none }
+.media-menu button:first-child svg { fill: #86ead9 }
+.media-menu button:is(:hover,:focus-visible) { color: #1a112e; background: #ceafff; transform: translateY(-2px) }
+.media-menu button:first-child:is(:hover,:focus-visible) { background: #86ead9 }
+.media-menu button:is(:hover,:focus-visible) svg { fill: currentColor }
+.media-menu.stacked { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 10px }
+.media-menu.stacked button { position: static }
+.ship, pixel-player .screen { -webkit-touch-callout: none; user-select: none }
+.ship[aria-expanded=true] .billboard { border-color: var(--high); box-shadow: 0 0 0 3px #21162f, 0 0 22px var(--mid) }
+@media (max-width: 600px) {
+  .media-menu button { width: 88px; height: 40px; font-size: 12px; gap: 5px; padding: 0 6px }
+  .media-menu button svg { width: 15px; height: 15px }
+}
+@media (max-width: 355px) {
+  .media-menu button { width: 70px; font-size: 11px; padding: 0 3px; gap: 3px }
+  .media-menu button svg { width: 13px; height: 13px }
+}
