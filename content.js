@@ -37,6 +37,11 @@ const portfolio = {
               "title": "The arena rises",
               "src": "media/uploads/da2f5be1fd135b6f6cd3cf4375413ec6a8c57def063033bb52728bea2d66ba81.mp4",
               "poster": "media/uploads/c357d6ac265bfcb5da404c6012852d72ff863766219b5e0320d5c055c81a19d6.jpg"
+            },
+            {
+              "title": "Frost arena · Hill battle",
+              "src": "media/uploads/cbdff166c9ffafe37c1865581b6d4c4a8f053441d0fbe95e32e313cce340064e.mp4",
+              "poster": "media/uploads/12893dfab2b831ed0184a3ef1300de50e5b2c587093f8fbc6b4f50bbf6d7a3d5.jpg"
             }
           ]
         },
