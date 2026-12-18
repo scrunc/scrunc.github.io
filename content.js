@@ -311,11 +311,11 @@ const portfolio = {
   ],
   "collaborators": [
     {
-      "name": "PixelEdge",
-      "group": "Previously owned",
-      "role": "Now known as BDZone",
-      "url": "",
-      "logo": ""
+      "name": "Kaiser Fahim",
+      "group": "Collaborators",
+      "role": "GitHub ↗",
+      "url": "https://github.com/KaiserFahim",
+      "logo": "media/uploads/963b22e54678cc9481a0372d6bb779300e03309e8b3eb695c903b5c9df76bae8.jpg"
     },
     {
       "name": "Tasfiq",
@@ -330,6 +330,13 @@ const portfolio = {
       "role": "GitHub ↗",
       "url": "https://github.com/ssquadteam/",
       "logo": "media/uploads/e03dfbf57b9de8a54ba50dd0b0cd143fdd837901f72634ebb0f6eb40761c3ebf.jpg"
+    },
+    {
+      "name": "PixelEdge",
+      "group": "Previously owned",
+      "role": "Now known as BDZone",
+      "url": "",
+      "logo": ""
     },
     {
       "name": "RoyallSMP",
