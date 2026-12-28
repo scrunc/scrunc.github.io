@@ -157,10 +157,114 @@ const portfolio = {
       "wordmark": "Builds",
       "featured": true,
       "platform": "Minecraft",
-      "summary": "Server spawns and amusement parks, from Zenfun’s gardens to Skyland’s floating midway.",
-      "description": "Choose a build to see the full gallery and its original Planet Minecraft post.",
-      "banner": "media/uploads/625c0458c38387ff68ab52c2a9d7dd646dfbc5ec37a598d316427b847cf9a781.webp",
+      "summary": "Floating botanical spawns, server hubs and amusement parks, from the Pixeledge Botanical series to Skyland’s floating midway.",
+      "description": "Choose a build to see the full gallery, renders and showcase links.",
+      "banner": "media/uploads/6d201076d2fe2faec97ec07b109a6920e673aeabcd5761d1a2eca7368f77697a.webp",
       "builds": [
+        {
+          "id": "botanical-spawn-lobby",
+          "title": "Botanical Spawn / Lobby",
+          "platform": "MC 1.21+ · 318×370",
+          "summary": "Floating botanical island spawn with a central stone plaza, crate stalls and a connected PvP arena.",
+          "description": "A 318×370 floating botanical island built for Minecraft 1.21+. Lantern-lit dark stone paths radiate from the central plaza past a giant mushroom house, watchtower and five color-coded crate stalls beneath flowering azalea trees, with a connected PvP arena floating beside the main island.",
+          "url": "",
+          "banner": "media/uploads/dc1452f6eb506069fe9d6f74b3e797c9dc86db723aa8fe7cb9c81461f0060484.webp",
+          "media": [
+            {
+              "src": "media/uploads/dc1452f6eb506069fe9d6f74b3e797c9dc86db723aa8fe7cb9c81461f0060484.webp",
+              "alt": "Botanical Spawn / Lobby cover artwork — floating botanical island and connected PvP arena (318×370)."
+            },
+            {
+              "src": "media/uploads/a0e968e735b9c47c4d445823fbdf9fb1ee874a04bb7d22945e03e1c9f157eeab.webp",
+              "alt": "Central spawn plaza with dark stone walkways, wooden lantern posts and a giant red mushroom."
+            },
+            {
+              "src": "media/uploads/6b7cf656ffb63db27d781bd24372b17244f2f798ef22cde5d857ba604bf30274.webp",
+              "alt": "Nether portal and five color-coded crate stalls nestled beneath flowering azalea trees."
+            },
+            {
+              "src": "media/uploads/783eddac09d3dd2f2f078e0a69b3a8db4d9c312b888222dde4b05cca6f9ae314.webp",
+              "alt": "Tree-lined stone plaza looking toward the mushroom house, watchtower and sky lanterns."
+            },
+            {
+              "src": "media/uploads/d60e6e6cb348d3fe933ff1c2f0fa1ed5bcf5082feadb5dca0a9baa29664434ce.webp",
+              "alt": "Aerial overview of the floating botanical island, sky lanterns and connected PvP arena."
+            }
+          ],
+          "clips": []
+        },
+        {
+          "id": "botanical-2-lobby",
+          "title": "Botanical #2 Lobby",
+          "platform": "MC 1.21+ · 178×182",
+          "summary": "Floating botanical island featuring a cherry blossom promenade, village lanes and a moored airship.",
+          "description": "Second entry in the Pixeledge Botanical series at 178×182. A cherry blossom and crystal promenade leads to the central emblem portal, framed by mossy cliff walls, lantern-lit village market lanes, a garden pond and a moored airship overlooking the island.",
+          "url": "",
+          "banner": "media/uploads/6d201076d2fe2faec97ec07b109a6920e673aeabcd5761d1a2eca7368f77697a.webp",
+          "media": [
+            {
+              "src": "media/uploads/6d201076d2fe2faec97ec07b109a6920e673aeabcd5761d1a2eca7368f77697a.webp",
+              "alt": "Botanical #2 Lobby cover artwork — floating botanical island and cherry promenade (178×182)."
+            },
+            {
+              "src": "media/uploads/b7418847f5413835d7126baea71a9a886eae7c37fda5878050f0999dea6be75e.webp",
+              "alt": "Aerial view of the floating botanical island with its cherry promenade, pond and moored airship."
+            },
+            {
+              "src": "media/uploads/e5f3ebd7cbd338c02eff6b193abae29cbbc2d46cbc068c57e8b079efc49e4246.webp",
+              "alt": "Overlook past the blue balloon, autumn trees and cherry blossoms across the lobby."
+            },
+            {
+              "src": "media/uploads/723946020d61fe23ae180c8d2017440eae2d33cc158d70198558db86a1e97776.webp",
+              "alt": "Lantern-lit stone path winding past mossy cliff walls toward the cherry promenade."
+            },
+            {
+              "src": "media/uploads/760533ae4397a2f5c3aa95bef259bfddda1bb6ca18e6f958c884f9ebd4129b85.webp",
+              "alt": "Village lane lined with wooden market stalls, hedges and warm lanterns."
+            },
+            {
+              "src": "media/uploads/359d49bb74ce7e284a65f80ffd1f0ba936015f7921bbe58007c0e9014cc32e8b.webp",
+              "alt": "Cherry blossom and crystal promenade framing the central emblem portal."
+            }
+          ],
+          "clips": []
+        },
+        {
+          "id": "botanical-3-spawn-lobby",
+          "title": "Botanical #3 Spawn / Lobby",
+          "platform": "MC 1.21+ · 183×175",
+          "summary": "Botanical plaza with five crate spots, elevated portal, striped market stalls and floating airships.",
+          "description": "Third entry in the Pixeledge Botanical series at 183×175. A terraced botanical plaza centers five crate spots in front of timber cottages and a sweeping stone staircase leading to an elevated portal, surrounded by striped market stalls, cliffside towers and floating airships.",
+          "url": "",
+          "banner": "media/uploads/2f0bd2fa419580cfd64e6e2eac44b1dfed8545421a59e16f6069289693cc0ee3.webp",
+          "media": [
+            {
+              "src": "media/uploads/2f0bd2fa419580cfd64e6e2eac44b1dfed8545421a59e16f6069289693cc0ee3.webp",
+              "alt": "Botanical #3 Spawn / Lobby cover artwork — botanical plaza, 5 crate spots, portal and airships (183×175)."
+            },
+            {
+              "src": "media/uploads/1b0b54e0069583629a14646ff57b027381c25db50341c4f02dd72ee33a24e9ea.webp",
+              "alt": "Botanical plaza featuring five crate stalls, timber cottages and a purple airship overhead."
+            },
+            {
+              "src": "media/uploads/d2bf019fb317765eb54865e4f81b9f3c66b848085f1429766c5222f27419f319.webp",
+              "alt": "Elevated purple portal flanked by striped market stalls, hanging vines and stone towers."
+            },
+            {
+              "src": "media/uploads/703cfed4e70a02573a623f7890ad2c1d5ebc59b769e8e0d00e5a322d1e7930a1.webp",
+              "alt": "Elevated view across the terraced plaza, striped market stalls and floating airships."
+            },
+            {
+              "src": "media/uploads/cce8890b16fef8b8a7454c4c07015457bb2209c76ca19ba9ab6da49b6808e441.webp",
+              "alt": "Top-down overview of the Botanical #3 island layout, plaza, portal and cliff backdrop."
+            },
+            {
+              "src": "media/uploads/a8b0b51ca2466e2475da987cadcd1a8ffbf3ca4e5004f49603dfdf0b08a18a19.webp",
+              "alt": "Isometric render of Botanical #3 showing the cliffs, castle tower, market stalls and three airships."
+            }
+          ],
+          "clips": []
+        },
         {
           "id": "zenfun-s-spawn-2",
           "title": "Zenfun Spawn 2",
