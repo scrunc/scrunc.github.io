@@ -164,10 +164,11 @@ const portfolio = {
         {
           "id": "botanical-spawn-lobby",
           "title": "Botanical Spawn / Lobby",
-          "platform": "MC 1.21+ · 318×370",
+          "platform": "MC 1.21+ · 318×370 · 500 TK / $5",
           "summary": "Floating botanical island spawn with a central stone plaza, crate stalls and a connected PvP arena.",
-          "description": "A 318×370 floating botanical island built for Minecraft 1.21+. Lantern-lit dark stone paths radiate from the central plaza past a giant mushroom house, watchtower and five color-coded crate stalls beneath flowering azalea trees, with a connected PvP arena floating beside the main island.",
-          "url": "",
+          "description": "A 318×370 floating botanical island built for Minecraft 1.21+. Lantern-lit dark stone paths radiate from the central plaza past a giant mushroom house, watchtower and five color-coded crate stalls beneath flowering azalea trees, with a connected PvP arena floating beside the main island.\n\nPrice: 500 TK / $5 — contact via Discord to purchase.",
+          "url": "https://discord.gg/PcZajCtk6b",
+          "urlLabel": "Buy — 500 TK / $5 (Discord)",
           "banner": "media/uploads/dc1452f6eb506069fe9d6f74b3e797c9dc86db723aa8fe7cb9c81461f0060484.webp",
           "media": [
             {
@@ -196,10 +197,11 @@ const portfolio = {
         {
           "id": "botanical-2-lobby",
           "title": "Botanical #2 Lobby",
-          "platform": "MC 1.21+ · 178×182",
+          "platform": "MC 1.21+ · 178×182 · 500 TK / $5",
           "summary": "Floating botanical island featuring a cherry blossom promenade, village lanes and a moored airship.",
-          "description": "Second entry in the Pixeledge Botanical series at 178×182. A cherry blossom and crystal promenade leads to the central emblem portal, framed by mossy cliff walls, lantern-lit village market lanes, a garden pond and a moored airship overlooking the island.",
-          "url": "",
+          "description": "Second entry in the Pixeledge Botanical series at 178×182. A cherry blossom and crystal promenade leads to the central emblem portal, framed by mossy cliff walls, lantern-lit village market lanes, a garden pond and a moored airship overlooking the island.\n\nPrice: 500 TK / $5 — contact via Discord to purchase.",
+          "url": "https://discord.gg/PcZajCtk6b",
+          "urlLabel": "Buy — 500 TK / $5 (Discord)",
           "banner": "media/uploads/6d201076d2fe2faec97ec07b109a6920e673aeabcd5761d1a2eca7368f77697a.webp",
           "media": [
             {
@@ -232,10 +234,11 @@ const portfolio = {
         {
           "id": "botanical-3-spawn-lobby",
           "title": "Botanical #3 Spawn / Lobby",
-          "platform": "MC 1.21+ · 183×175",
+          "platform": "MC 1.21+ · 183×175 · 500 TK / $5",
           "summary": "Botanical plaza with five crate spots, elevated portal, striped market stalls and floating airships.",
-          "description": "Third entry in the Pixeledge Botanical series at 183×175. A terraced botanical plaza centers five crate spots in front of timber cottages and a sweeping stone staircase leading to an elevated portal, surrounded by striped market stalls, cliffside towers and floating airships.",
-          "url": "",
+          "description": "Third entry in the Pixeledge Botanical series at 183×175. A terraced botanical plaza centers five crate spots in front of timber cottages and a sweeping stone staircase leading to an elevated portal, surrounded by striped market stalls, cliffside towers and floating airships.\n\nPrice: 500 TK / $5 — contact via Discord to purchase.",
+          "url": "https://discord.gg/PcZajCtk6b",
+          "urlLabel": "Buy — 500 TK / $5 (Discord)",
           "banner": "media/uploads/2f0bd2fa419580cfd64e6e2eac44b1dfed8545421a59e16f6069289693cc0ee3.webp",
           "media": [
             {

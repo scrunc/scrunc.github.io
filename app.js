@@ -239,8 +239,10 @@ function openProject(project, parent, source) {
   $("#project-title").textContent = title;
   $(".description", dialog).textContent = project.description || "";
   linkTo($(".details a", dialog), project.url);
-  $(".details a", dialog).firstChild.textContent = project.url?.startsWith("https://www.planetminecraft.com/") ? "View on Planet Minecraft " :
-    project.url?.startsWith("https://github.com/") ? "View on GitHub " : "Visit project ";
+  $(".details a", dialog).firstChild.textContent = project.urlLabel ? project.urlLabel + " " :
+    project.url?.startsWith("https://www.planetminecraft.com/") ? "View on Planet Minecraft " :
+    project.url?.startsWith("https://github.com/") ? "View on GitHub " :
+    project.url?.startsWith("https://discord.gg/") ? "Contact on Discord " : "Visit project ";
   linkTo($(".release", dialog), project.release);
 
   entryList.replaceChildren();
